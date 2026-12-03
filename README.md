@@ -10,4 +10,5 @@ Go to Issues and sumbit an issue with the label enhancement.
 | Release             | Download                                                                                                                                   |
 |---------------------|--------------------------------------------------------------------------------------------------------------------------------------------|
 | VERSION 1.0.0 | [1.0.0](https://github.com/Knoxinova/NoCl1p-hub/releases/download/1.0.0/NOCLIP.HUB.bat)               |
-| VERSION 1.0.1 | [1.0.1](https://github.com/Knoxinova/NoCl1p-hub/releases/download/1.0.1/NOCLIP.HUB-V1.0.1.bat)               |
+| VERSION 1.0.1 | [1.0.1](https://github.com/Knoxinova/NoCl1p-hub/releases/download/1.0.1/NOCLIP.HUB.bat)               |
+| VERSION 1.0.2 | [1.0.2](https://github.com/Knoxinova/NoCl1p-hub/releases/download/1.0.2/NOCLIP.HUB.bat)               |

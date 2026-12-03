@@ -1,7 +1,13 @@
 # NoCl1p hub
-This project is a W.I.P
+> [!NOTE]
+>This project is a W.I.P meaning updates will happen ALOT
 # INSTRUCTIONS
 Go to releases and install the version you want.
 Each version can install the newest version so no need to ever come back here unless deleting the file on accident.
 # SUGGESTIONS?
 Go to Issues and sumbit an issue with the label enhancement.
+# DOWNLOADS
+| Release             | Download                                                                                                                                   |
+|---------------------|--------------------------------------------------------------------------------------------------------------------------------------------|
+| VERSION 1.0.0 | [1.0.0](https://github.com/Knoxinova/NoCl1p-hub/releases/download/1.0.0/NOCLIP.HUB.bat)               |
+| VERSION 1.0.0 | [1.0.0](https://github.com/Knoxinova/NoCl1p-hub/releases/download/1.0.1/NOCLIP.HUB.V1.0.1.bat)               |

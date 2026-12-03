@@ -1,2 +1,5 @@
-# NoCl1p-hub
-This is a project currently a W.I.P. Updates will be hosted here whenever i make any massive tweaks, working on adding stuff, add suggestions in issues :).
+# NoCl1p hub
+This project is a W.I.P
+# INSTRUCTIONS
+go to releases and install the version you want.
+Each version can install the newest version so no need to ever come back here unless deleting the file on accident.

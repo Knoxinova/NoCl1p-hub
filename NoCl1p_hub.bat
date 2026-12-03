@@ -61,6 +61,7 @@ if /i "%choice%"=="home" goto start
 pause >nul
 
 :download
+cls
 curl -L -o "NoCl1p_hub.bat" "https://raw.githubusercontent.com/Knoxinova/NoCl1p-hub/refs/heads/main/NoCl1p_hub.bat"
 echo DOWNLOAD SUCCESS YOU CAN DELETE THIS ONE NOW SAFELY
 set /p choice="Enter HOME to go home: "

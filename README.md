@@ -3,7 +3,10 @@
 >This project is a W.I.P meaning updates will happen ALOT
 # INSTRUCTIONS
 Go to releases and install the version you want.
-Each version can install the newest version so no need to ever come back here unless deleting the file on accident.
+Each version can install the newest version so no need to ever come back here unless deleting the file on accident or getting a dev build.
+>[!IMPORTANT]
+>Dev builds (pre-releases) are not supported by the update system just in case of bugs and issues. Also all pre-releases will be replaced with finished file, meaning pre-release files will be gone once final version is out.
+
 # SUGGESTIONS?
 Go to Issues and sumbit an issue with the label enhancement.
 # DOWNLOADS

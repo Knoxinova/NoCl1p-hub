@@ -7,6 +7,9 @@ Each version can install the newest version so no need to ever come back here un
 # SUGGESTIONS?
 Go to Issues and sumbit an issue with the label enhancement.
 # DOWNLOADS
+>[!note]
+>these will NOT contain pre-releases or community made releases
+
 | Release             | Download                                                                                                                                   |
 |---------------------|--------------------------------------------------------------------------------------------------------------------------------------------|
 | VERSION 1.0.0 | [1.0.0](https://github.com/Knoxinova/NoCl1p-hub/releases/download/1.0.0/NOCLIP.HUB.bat)               |

@@ -29,14 +29,15 @@ A self-updating Windows batch hub (`NOCLIP.HUB.bat`) with built-in version manag
 
 | Version | Status | Direct Download | Changelog |
 | :--- | :--- | :--- | :--- |
-| **v1.2.0** | ![Latest](https://img.shields.io/badge/Latest-brightgreen?style=flat-square) | [NOCLIP.HUB.bat](https://github.com/Knoxinova/NoCl1p-hub/releases/download/1.2.0/NOCLIP.HUB.bat) | [View Notes](https://github.com/Knoxinova/NoCl1p-hub/releases/tag/1.2.0) |
+| **v1.3.0** | ![Latest](https://img.shields.io/badge/Latest-brightgreen?style=flat-square) | [NOCLIP.HUB.bat](https://github.com/Knoxinova/NoCl1p-hub/releases/download/1.3.0/NOCLIP.HUB.bat) | [View Notes](https://github.com/Knoxinova/NoCl1p-hub/releases/tag/1.3.0) |
 
 <details>
-<summary><b>Older Versions (v1.0.0 – v1.1.0)</b></summary>
+<summary><b>Older Versions (v1.0.0 – v1.2.0)</b></summary>
 <br>
 
 | Version | Status | Direct Download | Changelog |
 | :--- | :--- | :--- | :--- |
+| **v1.2.0** | Legacy | [NOCLIP.HUB.bat](https://github.com/Knoxinova/NoCl1p-hub/releases/download/1.20.0/NOCLIP.HUB.bat) | [View Notes](https://github.com/Knoxinova/NoCl1p-hub/releases/tag/1.2.0) |
 | **v1.1.0** | Legacy | [NOCLIP.HUB.bat](https://github.com/Knoxinova/NoCl1p-hub/releases/download/1.1.0/NOCLIP.HUB.bat) | [View Notes](https://github.com/Knoxinova/NoCl1p-hub/releases/tag/1.1.0) |
 | **v1.0.2** | Legacy | [NOCLIP.HUB.bat](https://github.com/Knoxinova/NoCl1p-hub/releases/download/1.0.2/NOCLIP.HUB.bat) | [View Notes](https://github.com/Knoxinova/NoCl1p-hub/releases/tag/1.0.2) |
 | **v1.0.1** | Legacy | [NOCLIP.HUB.bat](https://github.com/Knoxinova/NoCl1p-hub/releases/download/1.0.1/NOCLIP.HUB.bat) | [View Notes](https://github.com/Knoxinova/NoCl1p-hub/releases/tag/1.0.1) |
